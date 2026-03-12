@@ -1,0 +1,120 @@
+{
+  "app": {
+    "title": "股票分析平台",
+    "sidebar": {
+      "language": "语言",
+      "navigation": "导航"
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "watchlist": "自选股",
+    "alert_config": "预警配置",
+    "notifications": "通知中心",
+    "data": "数据",
+    "tech_analysis": "技术分析",
+    "stock_detail": "股票详情"
+  },
+  "home": {
+    "title": "首页",
+    "shanghai_index": "上证指数",
+    "shenzhen_index": "深证指数",
+    "statistics": "统计",
+    "watchlist_preview": "自选股预览",
+    "no_watchlist": "暂无自选股，请在自选股页面添加"
+  },
+  "watchlist": {
+    "title": "自选股管理",
+    "add_stock": "添加股票",
+    "enter_code": "输入股票代码",
+    "code_placeholder": "例如：000001",
+    "add": "添加",
+    "add_success": "已添加 {symbol}",
+    "add_fail": "添加失败：{error}",
+    "my_watchlist": "我的自选股",
+    "delete": "删除",
+    "delete_success": "已删除 {symbol}",
+    "no_watchlist": "暂无自选股"
+  },
+  "alert": {
+    "title": "预警配置",
+    "add_new": "新增预警",
+    "stock_code": "股票代码",
+    "alert_type": "预警类型",
+    "threshold": "阈值",
+    "status": "状态",
+    "enabled": "启用",
+    "disabled": "禁用",
+    "save": "保存",
+    "delete": "删除",
+    "cancel": "取消",
+    "edit": "编辑",
+    "active": "生效中",
+    "paused": "已暂停",
+    "triggered": "已触发",
+    "expired": "已过期",
+    "no_alerts": "暂无预警配置",
+    "filter_status": "状态筛选",
+    "all": "全部",
+    "rise": "上涨",
+    "fall": "下跌",
+    "above": "高于",
+    "below": "低于",
+    "volume": "成交量",
+    "custom": "自定义",
+    "note": "备注（可选）",
+    "note_placeholder": "例如：茅台涨幅超5%提醒",
+    "advanced_settings": "高级设置",
+    "check_frequency": "检查频率（秒）",
+    "cooldown_period": "冷却期（秒）",
+    "set_expire": "设置过期时间",
+    "expire_date": "过期日期",
+    "enter_code": "请输入股票代码",
+    "create_failed": "创建失败",
+    "list": "预警列表",
+    "total": "总配置数"
+  },
+  "notification": {
+    "title": "通知中心",
+    "unread": "条未读通知",
+    "no_unread": "暂无未读通知",
+    "mark_all_read": "全部标为已读",
+    "clear_all": "清除全部",
+    "mark_read": "标记已读",
+    "delete": "删除",
+    "no_notifications": "暂无通知",
+    "test_function": "测试功能",
+    "add_test_notification": "添加测试通知",
+    "add_test_success": "已添加测试通知"
+  },
+  "tech_analysis": {
+    "title": "技术分析",
+    "bollinger": {
+      "title": "布林带参数",
+      "ma_period": "MA 周期 (N)",
+      "std_multiplier": "标准差倍数 (P)",
+      "time_range": "时间范围"
+    },
+    "kdj": {
+      "title": "KDJ 参数",
+      "n_rsv": "N (RSV 周期)",
+      "m1_k": "M1 (K 平滑)",
+      "m2_d": "M2 (D 平滑)"
+    },
+    "analyze": "分析"
+  },
+  "data": {
+    "title": "数据管理"
+  },
+  "common": {
+    "version": "版本",
+    "updated": "更新时间"
+  },
+  "stock_detail": {
+    "title": "股票详情",
+    "enter_code": "输入股票代码",
+    "clear": "清除",
+    "realtime": "实时行情",
+    "kline": "K线图表"
+  }
+}

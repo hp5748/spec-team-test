@@ -1,0 +1,19 @@
+# 股票分析平台依赖
+
+# 数据采集
+akshare>=1.12.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web界面
+streamlit>=1.28.0
+
+# 可视化
+plotly>=5.18.0
+
+# 定时任务
+apscheduler>=3.10.0
+
+# 数据库 (sqlite3 为 Python 内置，无需安装)

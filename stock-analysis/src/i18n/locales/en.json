@@ -1,0 +1,120 @@
+{
+  "app": {
+    "title": "Stock Analysis Platform",
+    "sidebar": {
+      "language": "Language",
+      "navigation": "Navigation"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "watchlist": "Watchlist",
+    "alert_config": "Alert Config",
+    "notifications": "Notifications",
+    "data": "Data",
+    "tech_analysis": "Technical Analysis",
+    "stock_detail": "Stock Detail"
+  },
+  "home": {
+    "title": "Home",
+    "shanghai_index": "Shanghai Index",
+    "shenzhen_index": "Shenzhen Index",
+    "statistics": "Statistics",
+    "watchlist_preview": "Watchlist Preview",
+    "no_watchlist": "No watchlist yet. Please add in Watchlist page."
+  },
+  "watchlist": {
+    "title": "Watchlist Management",
+    "add_stock": "Add Stock",
+    "enter_code": "Enter stock code",
+    "code_placeholder": "e.g. 000001",
+    "add": "Add",
+    "add_success": "Added {symbol}",
+    "add_fail": "Failed: {error}",
+    "my_watchlist": "My Watchlist",
+    "delete": "Delete",
+    "delete_success": "Deleted {symbol}",
+    "no_watchlist": "No watchlist yet"
+  },
+  "alert": {
+    "title": "Alert Configuration",
+    "add_new": "Add Alert",
+    "stock_code": "Stock Code",
+    "alert_type": "Alert Type",
+    "threshold": "Threshold",
+    "status": "Status",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "save": "Save",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "active": "Active",
+    "paused": "Paused",
+    "triggered": "Triggered",
+    "expired": "Expired",
+    "no_alerts": "No alerts configured",
+    "filter_status": "Filter by Status",
+    "all": "All",
+    "rise": "Rise",
+    "fall": "Fall",
+    "above": "Above",
+    "below": "Below",
+    "volume": "Volume",
+    "custom": "Custom",
+    "note": "Note (optional)",
+    "note_placeholder": "e.g. Alert when stock rises 5%",
+    "advanced_settings": "Advanced Settings",
+    "check_frequency": "Check Frequency (seconds)",
+    "cooldown_period": "Cooldown Period (seconds)",
+    "set_expire": "Set Expiration",
+    "expire_date": "Expiration Date",
+    "enter_code": "Please enter stock code",
+    "create_failed": "Creation failed",
+    "list": "Alert List",
+    "total": "Total"
+  },
+  "notification": {
+    "title": "Notifications",
+    "unread": "unread notifications",
+    "no_unread": "No unread notifications",
+    "mark_all_read": "Mark All Read",
+    "clear_all": "Clear All",
+    "mark_read": "Mark Read",
+    "delete": "Delete",
+    "no_notifications": "No notifications",
+    "test_function": "Test Function",
+    "add_test_notification": "Add Test Notification",
+    "add_test_success": "Test notification added"
+  },
+  "tech_analysis": {
+    "title": "Technical Analysis",
+    "bollinger": {
+      "title": "Bollinger Bands Parameters",
+      "ma_period": "MA Period (N)",
+      "std_multiplier": "Std Dev Multiplier (P)",
+      "time_range": "Time Range"
+    },
+    "kdj": {
+      "title": "KDJ Parameters",
+      "n_rsv": "N (RSV Period)",
+      "m1_k": "M1 (K Smooth)",
+      "m2_d": "M2 (D Smooth)"
+    },
+    "analyze": "Analyze"
+  },
+  "data": {
+    "title": "Data Management"
+  },
+  "common": {
+    "version": "Version",
+    "updated": "Updated"
+  },
+  "stock_detail": {
+    "title": "Stock Detail",
+    "enter_code": "Enter stock code",
+    "clear": "Clear",
+    "realtime": "Real-time Quote",
+    "kline": "K-Line Chart"
+  }
+}
